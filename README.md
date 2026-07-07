@@ -9,6 +9,8 @@ The dashboard is designed to support data-driven decision-making through interac
 
 ## 📊 Dashboard Preview
 
+![Coffee Shop Sales Dashboard](Dashboard_Img.png)
+
 
 ## 🎯 Objectives
 
