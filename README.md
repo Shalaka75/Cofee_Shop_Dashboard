@@ -12,6 +12,18 @@ The dashboard is designed to support data-driven decision-making through interac
 ![Coffee Shop Sales Dashboard](Dashboard_Img.png)
 
 
+## 🛠 Tools & Technologies
+
+- Microsoft Excel
+- Advanced Excel
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- Conditional Formatting
+- Excel Formulas
+- Dashboard Design
+
+  
 ## 🎯 Objectives
 
 - Microsoft Excel
