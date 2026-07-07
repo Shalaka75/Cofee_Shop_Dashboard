@@ -1,4 +1,4 @@
-☕ Coffee Shop Sales Dashboard (Excel)
+## ☕ Coffee Shop Sales Dashboard (Excel)
 
 ## 📌 Project Overview
 
